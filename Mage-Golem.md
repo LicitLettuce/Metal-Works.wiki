@@ -2,7 +2,7 @@
 The Mage Golem is a new passive mob added by Metal Works. While it is unable to move or attack, the Mage Golem is an invaluable tool to the player, as it will block most hostile mob spawns within a radius of 8-64 blocks, with few exceptions. 
 
 # Summoning and Behavior
-The Mage Golem can be summoned by placing 2 Rose Gold blocks on top of one another, then placing a carved pumpkin on top, similar to a snow golem. It will begin blocking spawns the moment it is summoned.
+The Mage Golem can be summoned by placing 2 [rose gold](https://github.com/LicitLettuce/Metal-Works/wiki/Rose-Gold) blocks on top of one another, then placing a carved pumpkin on top, similar to a snow golem. It will begin blocking spawns the moment it is summoned.
 
 The Mage Golem cannot move on its own, and must be moved by the player or another external force if it is to be relocated. It possesses no natural means of self-defense, and devotes all of its focus to its arcane ritual of spawn prevention. Most hostile mobs will target and attempt to destroy the golem if they detect it, so be sure to have some sort of protection in place before summoning. 
 
