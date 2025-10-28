@@ -1,5 +1,5 @@
 # Overview
-Bronze is one of 3 new metals added by Metal Works. It is an alloy of **copper** and [**tin**](https://github.com/LicitLettuce/Metal-Works/wiki/Tin), and serves as a stopgap between iron and diamond, as well as providing a small amount of fire protection. 
+**Bronze** is one of 3 new metals added by Metal Works. It is an alloy of **copper** and [**tin**](https://github.com/LicitLettuce/Metal-Works/wiki/Tin), and serves as a stopgap between iron and diamond, as well as providing a small amount of fire protection. 
 
 # Obtainment
 As an alloy, bronze does not generate as an ore, and instead must be crafted by combining 4 copper and 4 [tin](https://github.com/LicitLettuce/Metal-Works/wiki/Tin) in a crafting grid, in any pattern. This can be done both before and after smelting, but using raw ingredients will result in **raw bronze,** which must be smelted into ingots before use. 
