@@ -15,7 +15,7 @@ The power levels are as follows:
 * 9-17 sources -- 32 block radius 
 * 18 sources -- 64 block radius 
 
-This radius is calculated as a sphere around the golem, in a similar way to how a beacon functions. A fully powered golem's range will have a diameter of 128 blocks, and a range of 64 blocks in all directions. 
+This radius is calculated as a sphere around the golem, in a similar way to how a beacon functions. A fully powered golem's sphere will have a diameter of 128 blocks, and a range of 64 blocks in all directions. 
 
 The golem will not prevent existing mobs from entering its radius, but rather, will prevent any new hostile mobs from spawning within its sphere of influence. Passive and some neutral mobs will continue to spawn naturally.
 
