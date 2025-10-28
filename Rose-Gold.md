@@ -2,7 +2,7 @@
 **Rose gold** is one of 3 new metals added by Metal Works. It is an upgrade to gold, offering the same enchantability, with more durability and better stats. It can also be used for a number of arcane purposes, such as providing enchantment power through [**Mage Fire**](https://github.com/LicitLettuce/Metal-Works/wiki/Mage-Fire) or hostile mob protection through the rose gold **Mage Golem.**
 
 # Obtainment
-As an alloy, rose gold does not generate as an ore, and instead must be crafted by combining 4 copper and 4 gold in a crafting grid, in any pattern. This can be done both before and after smelting, but using raw ingredients will result in **raw rose gold**, which must be smelted into ingots before use.
+As an alloy, rose gold does not generate as an ore, and instead must be crafted by combining 4 copper and 4 gold in a crafting grid, in any pattern. This can be done both before and after smelting, but using raw ingredients will result in **crude rose gold**, which must be smelted into ingots before use.
 
 Rose gold ingots and items can also be found rarely as loot in villages and other structures, and more frequently in difficult "end-game" structures such as Woodland Mansions or Ancient Cities.
 
