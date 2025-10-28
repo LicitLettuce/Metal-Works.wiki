@@ -9,6 +9,7 @@ Tin ingots and gear can also be found as loot in villages.
 ![Tin Ore Render](https://cdn.imgchest.com/files/91984ddb8ad1.png)
 
 Tin may also be found in the nether, at any height. Nether tin ore will drop tin nuggets when mined.
+
 ![alt](https://cdn.imgchest.com/files/971c7523ae9c.png)
 
 # Usage
