@@ -15,4 +15,4 @@ Rose gold nuggets can be combined with a beetroot to create a **rose gold beetro
 
 Rose gold nuggets can also be used to make **mage powder** when combined with blaze powder, which is used in the creation of all [**Mage Fire**](https://github.com/LicitLettuce/Metal-Works/wiki/Mage-Fire) items. 
 
-2 blocks of rose gold can be used with a carved pumpkin to summon a **Mage Golem,** which prevents hostile mobs from spawning around itself. 
+2 blocks of rose gold can be used with a carved pumpkin to summon a [**Mage Golem,**](https://github.com/LicitLettuce/Metal-Works/wiki/Mage-Golem) which prevents hostile mobs from spawning around itself. 
