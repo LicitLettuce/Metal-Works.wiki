@@ -11,4 +11,4 @@ Bronze ingots can be crafted into decorative blocks, or used to create strong, d
 
 Bronze gear is generally stronger than iron, offering more durability, damage, and efficiency. However, it falls short of diamond, serving as a way to bridge the gap between the two tiers of material. For instance, while a bronze pickaxe is stronger than an iron one, it still cannot break obsidian. Bronze armor also provides a small amount of **Fire Protection,** reducing the amount of damage its wearer takes from fire. Fun fact: all bronze items are fire- and lava-proof!
 
-[This is where an image of bronze stuff would go if Image Chest didn't blow up and die!]
+![Bronze decorative render](https://cdn.imgchest.com/files/7b69d93dae2b.png)
