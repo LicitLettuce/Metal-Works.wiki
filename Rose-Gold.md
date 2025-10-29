@@ -11,6 +11,8 @@ Rose gold can be used to create a handful of decorative blocks, as well as a ful
 
 Rose gold gear offers the same enchantability as gold, but has more durability, as well as higher stats. It does not, however, offer the same immunity to Piglin aggression that gold provides, as within Piglin culture, warping their sacred gold in such a way is viewed as twisted and despicable. 
 
+![Rose gold decorative render](https://cdn.imgchest.com/files/83ead45892a1.png)
+
 Rose gold nuggets can be combined with a beetroot to create a **rose gold beetroot,** which provides a large amount of saturation, and has a chance to grant the regeneration effect upon consumption. 
 
 Rose gold nuggets can also be used to make **mage powder** when combined with blaze powder, which is used in the creation of all [**Mage Fire**](https://github.com/LicitLettuce/Metal-Works/wiki/Mage-Fire) items. 
