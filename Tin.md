@@ -20,4 +20,4 @@ Tin gear is generally faster and more lightweight than iron, as well as being ea
 Tin can also be crafted into a full suite of decorative blocks, which, like vanilla's copper, will oxidize over time, going from a light grey-green to a dark black-purple color. All tin blocks (with the exception of doors) are capable of weathering, and in the future, tin gear will be able to oxidize as well, offering different stats depending on its condition. 
 ![Tin Decorative Render](https://cdn.imgchest.com/files/dca963d4a9f0.png)
 
-Tin ingots can also be combined in a crafting grid with 4 copper ingots, in any pattern, to make **Bronze ingots.** Raw tin can similarly be used to create **Raw bronze,** which must be smelted before use.
+Raw tin can also be combined in a crafting grid with raw copper to make **crude bronze,** which can then be smelted into **[bronze](https://github.com/LicitLettuce/Metal-Works/wiki/Bronze) ingots.**
