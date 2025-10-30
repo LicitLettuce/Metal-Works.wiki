@@ -1,5 +1,5 @@
 # Overview
-**Tin** is one of 3 new metals added by Metal Works. It is a lightweight metal intended to be a sidegrade to iron, offering lower stats but more efficiency and speed. It is also a key ingredient in **Bronze.**
+**Tin** is one of 3 new metals added by Metal Works. It is a lightweight metal intended to be a sidegrade to iron, offering lower stats but more efficiency and speed. It is also a key ingredient in **[Bronze](https://github.com/LicitLettuce/Metal-Works/wiki/Bronze).**
 
 
 # Obtainment
