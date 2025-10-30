@@ -15,7 +15,7 @@ Tin may also be found in the nether, at any height. Nether tin ore will drop tin
 # Usage
 Raw tin can be smelted into ingots, which can be crafted into a wide variety of decorative blocks, as well as a standard suite of armor and tools. 
 
-Tin gear is generally faster and more lightweight than iron, as well as being easier to craft, as a single tin deposit will yield significantly more metal than a single iron deposit. However, this comes at the cost of lower stats, so be sure to use the gear that suits your playstyle best. 
+Tin gear is generally faster and more lightweight than iron, as well as being easier to craft, as a single tin deposit will yield significantly more metal than a single iron deposit. However, this comes at the cost of lower stats, so be sure to use the gear that suits your playstyle best. Additionally, due to its malleable nature, tin gear will produce a full ingot when melted down in a furnace.
 
 Tin can also be crafted into a full suite of decorative blocks, which, like vanilla's copper, will oxidize over time, going from a light grey-green to a dark black-purple color. All tin blocks (with the exception of doors) are capable of weathering, and in the future, tin gear will be able to oxidize as well, offering different stats depending on its condition. 
 ![Tin Decorative Render](https://cdn.imgchest.com/files/dca963d4a9f0.png)
